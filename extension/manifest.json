@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "VeriLens",
+  "version": "1.0.0",
+  "description": "Multimodal fake image and video detection assistant",
+  "permissions": ["activeTab", "contextMenus", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html" },
+  "content_scripts": [{ "matches": ["<all_urls>"], "js": ["content.js"] }]
+}
